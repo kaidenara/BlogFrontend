@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🌙 Global Theme Variables */
+:root {
+  --color-bg: #f9fafb;
+  --color-text: #1f2937;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  @apply bg-background text-text-primary;
+}
+
+.dark body {
+  background-color: #111827; /* background.dark */
+  color: #f9fafb; /* text.light */
+}
+
+/* Optional: card and element adaptation */
+.dark .card {
+  background-color: #1f2937;
+  color: #f9fafb;
+}
+
+/* Smooth transitions for theme changes */
+/* * {
+  transition: background-color 0.2s ease, color 0.2s ease;
+} */
+
+/* Optional: link hover effect */
+a {
+  text-decoration: none;
+}
+a:hover {
+  opacity: 0.85;
+} 
